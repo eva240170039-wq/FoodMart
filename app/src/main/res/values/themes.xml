@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.FoodMart"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Warna utama FoodMart -->
+        <item name="colorPrimary">#F57C00</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Warna sekunder -->
+        <item name="colorSecondary">#FFB74D</item>
+        <item name="colorOnSecondary">#3E2723</item>
+
+        <!-- Warna latar -->
+        <item name="colorSurface">#FFF8F0</item>
+        <item name="colorOnSurface">#333333</item>
+
+        <!-- Warna tambahan -->
+        <item name="colorSurfaceVariant">#FFE0B2</item>
+        <item name="colorOnSurfaceVariant">#6D4C41</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">#FFF8F0</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">#FFF8F0</item>
+
+    </style>
+
+    <style name="Theme.FoodMart"
+        parent="Base.Theme.FoodMart" />
+
+</resources>

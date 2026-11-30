@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="#FFFCF9"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="#F0E5D8"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- FOTO PRODUK -->
+        <ImageView
+            android:id="@+id/ivCartProduct"
+            android:layout_width="82dp"
+            android:layout_height="100dp"
+            android:background="#FFF3E5"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Foto produk keranjang" />
+
+        <!-- INFORMASI PRODUK -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <!-- NAMA -->
+            <TextView
+                android:id="@+id/tvCartProductName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama Produk"
+                android:textColor="#333333"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:maxLines="2" />
+
+            <!-- HARGA -->
+            <TextView
+                android:id="@+id/tvCartProductPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Rp 0"
+                android:textColor="#F57C00"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- SUBTOTAL ITEM -->
+            <TextView
+                android:id="@+id/tvCartProductSubtotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Subtotal: Rp 0"
+                android:textColor="#777777"
+                android:textSize="12sp" />
+
+            <!-- JUMLAH DAN HAPUS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- MINUS -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCartMinus"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:text="−"
+                    android:textSize="16sp"
+                    android:textColor="#E87500"
+                    app:backgroundTint="#FFF0DC"
+                    app:cornerRadius="10dp" />
+
+                <!-- JUMLAH -->
+                <TextView
+                    android:id="@+id/tvCartQuantity"
+                    android:layout_width="38dp"
+                    android:layout_height="34dp"
+                    android:gravity="center"
+                    android:text="1"
+                    android:textColor="#333333"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- PLUS -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCartPlus"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#F57C00"
+                    app:cornerRadius="10dp" />
+
+                <!-- HAPUS -->
+                <TextView
+                    android:id="@+id/btnRemoveCartItem"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:padding="5dp"
+                    android:text="Hapus"
+                    android:textColor="#D32F2F"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
